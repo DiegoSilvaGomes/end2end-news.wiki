@@ -57,6 +57,8 @@ Resposta: 192.0.2.1
 Seu navegador acessa o site no IP 192.0.2.1
 </code></pre>
 <hr>
+[image](https://github.com/user-attachments/assets/9144653b-03f8-431e-aee4-6cf34771c277)
+
 <h3>🚀 Dicas</h3>
 <ul>
 <li>
