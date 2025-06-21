@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Claro! Aqui está uma página pronta para sua <strong>Wiki do GitHub</strong>, explicando de forma clara e objetiva a <strong>importância, diferenças e funcionamento de PoC (Proof of Concept) e MVP (Minimum Viable Product)</strong>.</p>
 <hr>
 <h2>🚀 PoC e MVP – O que são, por que são importantes e como funcionam</h2>
 <p>No desenvolvimento de produtos e sistemas, os conceitos de <strong>PoC (Prova de Conceito)</strong> e <strong>MVP (Produto Mínimo Viável)</strong> são fundamentais para validar ideias, reduzir riscos e acelerar a entrega de valor.</p>
