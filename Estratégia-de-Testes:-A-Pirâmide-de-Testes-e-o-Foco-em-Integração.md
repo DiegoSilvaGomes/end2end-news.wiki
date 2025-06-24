@@ -128,6 +128,6 @@ E2E | ⏳ Futuro opcional | Testar a jornada completa do usuário
 
 
 <hr>
-<p>Se quiser, posso gerar também um <strong>diagrama ilustrativo da pirâmide de testes</strong>, ou um exemplo prático de teste de integração com Jest/Supertest. Deseja que eu inclua?</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
