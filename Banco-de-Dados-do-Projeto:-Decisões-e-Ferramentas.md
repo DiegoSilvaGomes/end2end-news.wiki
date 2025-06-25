@@ -103,6 +103,3 @@ O stack escolhido (PostgreSQL + pg + node-pg-migrate) oferece:
 * Simplicidade e clareza no acesso ao banco.
 * Facilidade para evoluir o esquema ao longo do ciclo de vida do projeto.
 
----
-
-Se quiser, posso gerar um arquivo `wiki.md` formatado, ou preparar comandos de setup para novos desenvolvedores. Deseja isso? 🚀
