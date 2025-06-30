@@ -64,7 +64,8 @@ sudo apt install postgresql-client
 2. Conecte ao banco:
 
 ```bash
-psql -h localhost -p 5432 -U user -d app_db
+psql -h localhost -U postgres -d postgres
+
 ```
 
 Você será solicitado a digitar a senha: `password`
@@ -82,12 +83,19 @@ choco install postgresql
 3. Conecte via terminal do Windows (CMD ou PowerShell):
 
 ```powershell
-psql -h localhost -p 5432 -U user -d app_db
+psql -h localhost -U postgres -d postgres
 ```
 
 Digite a senha `password` quando solicitado.
 
 ---
+
+🧠 Explicação dos parâmetros:
+-h localhost: o serviço está rodando localmente (via Docker)
+
+-U postgres: usuário padrão criado pelo container
+
+-d postgres: banco de dados padrão criado junto com o usuário
 
 ### 🧹 Parar e remover o container
 
