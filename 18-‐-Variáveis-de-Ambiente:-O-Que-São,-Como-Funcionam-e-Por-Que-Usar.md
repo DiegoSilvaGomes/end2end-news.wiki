@@ -49,6 +49,17 @@ E no código:
 const apiUrl = process.env.NEXT_PUBLIC_API_URL;
 ```
 
+No docker compose com a propriedade env_file:
+
+```docker
+services:
+  database:
+    image: "postgres:16.0-alpine3.18"
+    env_file:
+      - ../.env
+    ports:
+      - "5432:5432"
+```
 ---
 
 ## 🚨 Por Que Variáveis de Ambiente São Importantes?
