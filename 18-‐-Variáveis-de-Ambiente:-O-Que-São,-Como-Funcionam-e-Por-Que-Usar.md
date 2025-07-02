@@ -33,8 +33,11 @@ const dbUrl = process.env.DATABASE_URL;
 Crie um arquivo `.env` na raiz do projeto:
 
 ```
-DATABASE_URL=postgres://user:password@localhost:5432/mydb
-API_KEY=meu_token_secreto
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_USER=local_user
+POSTGRES_DB=local_db
+POSTGRES_PASSWORD=local_password
 ```
 
 No Next.js, variáveis com prefixo `NEXT_PUBLIC_` são expostas no frontend:
