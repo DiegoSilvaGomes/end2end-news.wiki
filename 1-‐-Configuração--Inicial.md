@@ -6,6 +6,7 @@ Welcome to the end2end-news wiki!
 
 - [Git](https://git-scm.com/)
 - [NVM](https://github.com/nvm-sh/nvm) instalado
+-- Se for Windows tem que instalar o nvm-windows: https://github.com/coreybutler/nvm-windows/releases e baixar o arquivo nvm-setup.exe
 - Editor de código (ex: VSCode)
 
 ---
@@ -95,6 +96,7 @@ Seu `package.json` deve conter algo como:
 
 - [Git](https://git-scm.com/)
 - [NVM](https://github.com/nvm-sh/nvm)
+-- Se for Windows tem que instalar o nvm-windows: https://github.com/coreybutler/nvm-windows/releases e baixar o arquivo nvm-setup.exe
 - Editor de código (ex: VSCode)
 
 ---
